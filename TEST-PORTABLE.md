@@ -15,7 +15,11 @@ Simpan screenshot versi, hasil impor sintetis, dan tampilan pratinjau pada skala
 
 Aktifkan internet pada versi lama yang dapat berjalan; tunggu update siap lalu tutup. Setelah updater selesai, buka launcher versi hasil pembaruan di akar folder. Periksa versi, coba impor sintetis lagi, dan pastikan data serta pengaturan uji tetap ada. Bandingkan cadangan Backups/updates.
 
-Jika versi lama tidak bisa dibuka atau pembaruan otomatis gagal, tutup aplikasi dan cadangkan seluruh folder portabel. Ikuti petunjuk pembaruan manual di [README](README.md) dan halaman rilis agar `Data/` dan `settings.json` tetap tersimpan. Jangan gunakan ZIP lama hanya karena disebut di riwayat pengujian.
+### Uji pembaruan manual jika auto-update tidak tersedia
+
+1. Pakai dua folder uji yang terpisah. Di versi lama, buat data sintetis dan ubah satu pengaturan yang mudah diperiksa. Pilih **Keluar ScanHaji** dari tray, bukan sekadar menutup jendela. Jika proses updater berjalan untuk folder itu, tunggu sampai selesai sebelum membuat cadangan penuh folder lama.
+2. Ekstrak ZIP versi tujuan ke folder uji baru. Salin `Data/` dan `settings.json` dari cadangan ke akar folder baru, bukan ke `current/`. Jangan salin EXE, `Update.exe`, atau `current/` lama. Pastikan lokasi foto dan crop pada profil uji hanya menunjuk folder dummy sebelum memproses gambar.
+3. Buka launcher berversi di akar folder baru. Periksa versi, data sintetis, dan pengaturan tadi. Keluar penuh, buka lagi dari launcher yang sama, lalu ulangi pemeriksaan. Simpan screenshot tanpa data asli. Jangan hapus cadangan lama jika ada yang tidak sesuai.
 
 Cadangan pembaruan mencakup `Data/` dan berkas pengaturan. Folder foto atau hasil crop di luar `Data/` tidak ikut cadangan ini. Cadangkan folder tersebut secara terpisah; jika jalurnya berubah saat pindah PC, pilih ulang folder foto melalui **Pilih Paspor**.
 
