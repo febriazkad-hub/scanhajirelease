@@ -24,6 +24,7 @@ jobs:
       - name: Verify anonymous feed, package hashes and portable layout
         env:
           RELEASE_TAG: ${{ github.event.release.tag_name || inputs.release_tag }}
+          RELEASE_IS_PRERELEASE: ${{ github.event.release.prerelease }}
           RELEASE_REPOSITORY: ${{ github.repository }}
         shell: python
         run: |
@@ -32,6 +33,9 @@ jobs:
           repo = os.environ["RELEASE_REPOSITORY"]
           event = os.environ["GITHUB_EVENT_NAME"]
           tag = os.environ.get("RELEASE_TAG", "")
+          if event == "release" and os.environ.get("RELEASE_IS_PRERELEASE", "").lower() == "true":
+              print("Skip prerelease event: stable clients do not use it.")
+              raise SystemExit(0)
           if event in ("release", "workflow_dispatch"):
               assert re.fullmatch(r"v[0-9]+\.[0-9]+\.[0-9]+", tag), "Expected a stable tag (vX.Y.Z)"
           print("Verifier workflow SHA:", os.environ.get("GITHUB_WORKFLOW_SHA", "local"))
