@@ -1,6 +1,6 @@
-# ScanHaji 2.5.1 portable .NET Framework 4.8
+# Pemulihan ScanHaji portable (.NET Framework 4.8)
 
-Ekstrak seluruh isi ZIP rilis ke folder yang dapat ditulis, lalu jalankan **ScanHaji.exe** di akar folder.
+Ekstrak seluruh isi ZIP rilis ke folder yang dapat ditulis, lalu jalankan **`ScanHaji v<versi>.exe`** di akar folder.
 
 Aplikasi menggunakan **.NET Framework 4.8 bawaan Windows**, dan dapat berjalan pada Framework 4.8.1. Pada Windows 10 mulai 1903 dan Windows 11 standar, pengguna tidak perlu memasang .NET Desktop Runtime 10 atau SDK. Library impor digabung ke EXE; tidak memerlukan Excel/Office maupun DLL tambahan.
 
@@ -10,7 +10,7 @@ Impor XLS/XLSX Siskohat dan penyimpanan data berjalan offline. OCR API dan auto-
 
 Data dan settings.json berada di akar folder portable di luar current. Tutup sebelum memindahkan seluruh folder. Jangan hanya menyalin EXE atau current. Cadangan update tersedia di Backups/updates.
 
-Pengguna 2.2/2.3/2.4/2.5.0 dapat menerima 2.5.1 melalui auto-update saat versi lamanya dapat berjalan. Jika 2.4 belum dapat dibuka karena Desktop Runtime belum ada, tutup aplikasi dan ekstrak ZIP 2.5.1 ke folder lama: paket baru menggunakan Framework Windows dan mempertahankan Data/settings di akar.
+Jika launcher lama tidak terbuka atau pembaruan otomatis tidak berjalan, tutup ScanHaji dan cadangkan seluruh folder lama. Ekstrak ZIP stabil terbaru ke folder baru, bukan menimpa pemasangan lama. Salin `Data/` dan `settings.json` dari cadangan jika ada ke akar folder portabel baru, bukan ke `current/`. Buka launcher baru dan cek data serta pengaturan sebelum meninggalkan folder lama.
 
 ## Jika Windows memblokir
 
